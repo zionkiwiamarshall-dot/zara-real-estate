@@ -4,13 +4,14 @@ Website design concept for Zara Real Estate, Dar es Salaam. A plain static site:
 
 ## Changing something
 
-Everything is in `index.html`. Homes are in the list named `L` near the bottom: name, area, type, price in USD (0 shows "Price on request"), status and description. The WhatsApp number is in the `wa` function and the contact section.
+Everything is in `index.html`. The site opens with Petra Bay Maysara. Other homes go in the list named `L` near the bottom, which has a sample line to copy. The "homes" section stays hidden until that list has a home in it. Put photos in a `photos` folder. The WhatsApp number is in the `wa` function and the contact section.
 
 ## Before launch
 
-- **Permission.** Get Zara's approval to use the name, logo and listings.
+- **Approval.** Zara agreed to a website being made. Get their approval of this design before it goes live.
 - **Photos.** Property pictures are drawings. Replace them with Zara's photos and the official Petra Bay images.
-- **Listings.** Homes and prices come from old public listings. Confirm availability, prices, and whether each is per night or per month.
+- **Listings.** Old rentals were removed. Add homes only once Zara confirms availability, price, and whether it is per night or per month.
+- **Petra Bay.** Facts come from May 2026 news reports. Have Zara confirm them.
 - **Phone.** The site uses +255 658 870 122. One directory lists +255 658 870 112. Confirm which is right.
 - **Logo.** `logo.png` is cropped from an Instagram screenshot. Get the original file.
 - **Footer.** Remove the "Design concept" line once Zara approves the site.

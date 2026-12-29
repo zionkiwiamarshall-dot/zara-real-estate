@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zara Real Estate</title>
-<meta name="claude:search" content="Website design concept for Zara Real Estate, a boutique property agency on the Msasani Peninsula in Dar es Salaam. A visitor filters homes to rent, buy or book for a short stay, collects a viewing list and sends it by WhatsApp. Ocean teal and coral with a drawn coastline. A real estate or property listing site.">
+<meta name="claude:search" content="Website design concept for Zara Real Estate, a boutique property agency in Dar es Salaam. It opens with Petra Bay Maysara, a new development in Masaki, and a visitor asks for plans or describes the home they need, by WhatsApp. Deep teal and orange with drawn buildings. A real estate agency site.">
 <style>
 @font-face{font-family:"Instrument Sans";src:url(instrument-sans-latin-400-normal.woff2);font-weight:400;font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url(instrument-sans-latin-500-normal.woff2);font-weight:500;font-display:swap}
@@ -23,47 +23,46 @@ a{color:inherit;text-underline-offset:.2em}button,select{font:inherit;color:inhe
 </head>
 <body>
 <style>
-.top{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px var(--pad)}
-.logo{background:#fff;padding:6px 8px}.logo img{display:block;width:92px;height:auto}
-nav{display:flex;align-items:center;gap:clamp(16px,3vw,36px)}nav a{text-decoration:none;padding:11px 0;font-weight:500}nav a:hover{text-decoration:underline}
-.hero{position:relative;background:var(--sky)}.hero>svg{width:100%;height:clamp(620px,86svh,860px)}
-.hero h1{position:absolute;left:var(--pad);right:var(--pad);top:clamp(140px,19vh,180px);font-size:clamp(44px,5.2vw,76px);line-height:1.02;max-width:8.6em}
-.find{position:relative;z-index:2;margin:-64px var(--pad) 0;background:#fff;box-shadow:0 16px 48px #07364033}
-.tabs{display:flex}.tabs button{flex:0 1 160px;min-height:52px;border:0;background:var(--sand);font-weight:600;padding:0 10px}.tabs button[aria-pressed=true]{background:#fff}
-.row{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:16px;align-items:end;padding:20px}
-.row label{display:grid;gap:4px;font-size:14px;font-weight:600}.row select{width:100%;height:52px;border:1px solid #0c2a3177;border-radius:0;background:#fff;padding:0 10px;font-size:16px;font-weight:400}
-@media(max-width:800px){nav a:not(:last-child){display:none}.row{grid-template-columns:1fr 1fr}.row label:first-child,.row .btn{grid-column:1/-1}.hero>svg{height:max(600px,84svh)}.tabs button{flex:1;font-size:15px}}
+.top{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--pad);background:var(--deep);color:#fff}
+.logo{background:#fff;padding:5px 7px}.logo img{display:block;width:76px;height:auto}
+nav{display:flex;gap:clamp(16px,3vw,36px)}nav a{text-decoration:none;padding:11px 0;font-weight:500}nav a:hover{text-decoration:underline}
+#menu{display:none;min-height:48px;padding:0 18px;border:1.5px solid #ffffff99;background:none;font-weight:600}
+@media(max-width:800px){#menu{display:block}.js nav{display:none}nav{flex-direction:column;gap:0;padding:4px var(--pad) 16px;background:var(--sea);box-shadow:0 18px 30px #0006}.js nav.open{display:flex;position:absolute;inset:100% 0 auto}nav a{padding:14px 0;border-top:1px solid #ffffff33;font-size:19px}.top{flex-wrap:wrap}}
+.petra{background:var(--deep);color:#fff;display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch;min-height:min(80svh,760px)}
+.petra>div{padding:clamp(32px,4.5vw,72px) var(--pad);align-self:center}.petra svg{width:100%;height:100%;min-height:360px}
+.petra h1{font-size:clamp(42px,6vw,88px);margin-bottom:18px}.petra p{font-size:19px;margin-bottom:26px}
+.petra dl{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin:34px 0 0}.petra dt{font-size:15px}.petra dd{margin:2px 0 0;font:400 25px/1.2 "Tenor Sans",Optima,sans-serif;color:#ffc896}
+.petra small{display:block;margin-top:24px;font-size:14px}
+@media(max-width:800px){.petra{grid-template-columns:1fr}.petra svg{order:-1;min-height:0;height:min(32svh,270px)}.petra>div{padding-top:28px}.petra p{font-size:18px;margin-bottom:20px}}
 </style>
-<header class="top"><a class="logo" href="#top"><img src="logo.png" alt="Zara Real Estate, home" width="582" height="600"></a><nav aria-label="Main"><a href="#petra">Petra Bay</a><a href="#homes">Homes</a><a href="#owners">For owners</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></header>
-<main>
-<section class="hero" id="top">
-<svg id="scene" viewBox="0 0 1400 860" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Drawing of apartments, a villa and palms above the sea on the Msasani Peninsula"></svg>
-<h1>Homes on the Msasani Peninsula</h1></section>
-<div class="find"><div class="tabs" id="tabs" role="group" aria-label="What are you looking for"></div>
-<div class="row"><label>Area<select id="area"></select></label><label>Type<select id="type"></select></label><label>Budget<select id="budget"></select></label><a class="btn" href="#homes" id="go"></a></div></div>
-
-<style>
-.petra{margin-top:var(--gap);background:var(--deep);color:#fff;display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch}
-.petra>div{padding:clamp(48px,7vw,104px) var(--pad);align-self:center}.petra svg{width:100%;height:100%;min-height:360px}
-.petra h2{font-size:clamp(38px,5.2vw,68px);margin-bottom:18px}.petra p{font-size:19px}
-.petra dl{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin:28px 0 32px}.petra dt{font-size:15px}.petra dd{margin:2px 0 0;font:400 25px/1.2 "Tenor Sans",Optima,sans-serif;color:#ffc896}
-.petra small{display:block;margin-top:18px;font-size:14px}
-@media(max-width:800px){.petra{grid-template-columns:1fr}.petra svg{order:-1}}
-</style>
-<section class="petra" id="petra"><div><h2>Petra Bay Maysara</h2><p>A new development in Masaki by Petra Protek Construction, sold exclusively through Zara. Off-plan sales are open.</p>
+<header class="top"><a class="logo" href="#top"><img src="logo.png" alt="Zara Real Estate, home" width="582" height="600"></a><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="#petra">Petra Bay</a><a href="#find">Find a home</a><a href="#owners">For owners</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="petra" id="petra"><div><h1>Petra Bay Maysara</h1><p>New homes in Masaki, Dar es Salaam, by Petra Protek Construction. Off-plan sales are open, exclusively through Zara.</p>
+<a class="btn" id="petrago" rel="noopener">Ask for plans and prices</a>
 <dl><div><dt>Residences</dt><dd>80 homes</dd></div><div><dt>Bedrooms</dt><dd>2 to 4</dd></div><div><dt>Size</dt><dd>177 to 281 m²</dd></div><div><dt>Handover target</dt><dd>Q2 2028</dd></div></dl>
-<a class="btn" id="petrago" rel="noopener">Ask for plans and prices</a><small>Haile Selassie Road and Msasani Road, Plot 1133. Drawing is an artist's impression, not the architect's design.</small></div><svg id="petrapic" viewBox="0 0 720 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of four five-storey apartment buildings at dusk"></svg></section>
+<small>Haile Selassie Road and Msasani Road, Plot 1133. Drawing is an artist's impression, not the architect's design.</small></div><svg id="petrapic" viewBox="0 0 720 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of four five-storey apartment buildings at dusk"></svg></section>
+<style>
+.finder{padding:var(--gap) var(--pad) 0}.finder>p{margin:14px 0 28px;font-size:19px}
+.find{background:var(--sand)}.tabs{display:flex}.tabs button{flex:0 1 170px;min-height:54px;border:0;background:var(--sea);color:#fff;font-weight:600;padding:0 10px}.tabs button[aria-pressed=true]{background:var(--sand);color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:16px;align-items:end;padding:24px}
+.row label{display:grid;gap:4px;font-size:14px;font-weight:600}.row select{width:100%;height:52px;border:1px solid #0c2a3177;border-radius:0;background:#fff;padding:0 10px;font-size:16px;font-weight:400}
+@media(max-width:800px){.row{grid-template-columns:1fr 1fr;padding:18px}.row label:first-child,.row .btn{grid-column:1/-1}.tabs button{flex:1;font-size:15px}}
+</style>
+<section class="finder" id="find"><h2>Looking for something else?</h2><p>Zara also handles rentals, sales and short stays across the city. Say what you need and an agent will reply on WhatsApp.</p>
+<div class="find"><div class="tabs" id="tabs" role="group" aria-label="What are you looking for"></div>
+<div class="row"><label>Area<select id="area"></select></label><label>Type<select id="type"></select></label><label>Bedrooms<select id="beds"></select></label><a class="btn" id="go" rel="noopener">Ask an agent</a></div></div></section>
+
 <style>
 .homes{padding:var(--gap) var(--pad) 0}.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:32px}.head p{margin:0;font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:48px 28px}
-.pic{position:relative}.pic svg{width:100%;height:auto;aspect-ratio:4/3}.pic span{position:absolute;left:0;top:0;background:#fff;padding:6px 12px;font-size:14px;font-weight:600}
+.pic{position:relative}.pic svg,.pic img{display:block;object-fit:cover;width:100%;height:auto;aspect-ratio:4/3}.pic span{position:absolute;left:0;top:0;background:#fff;padding:6px 12px;font-size:14px;font-weight:600}
 .price{font:400 32px/1.1 "Tenor Sans",sans-serif;margin:18px 0 6px}.card h3{font:600 19px/1.3 "Instrument Sans",system-ui,sans-serif}.card p{margin:4px 0 14px}
 .act{display:flex;gap:10px;border-top:1px solid var(--line);padding-top:14px}.act>*{flex:1;min-height:48px;padding:8px 10px;font-size:16px}
 .add{background:#fff;border:1.5px solid var(--sea);font-weight:600}.add[aria-pressed=true]{background:var(--sea);color:#fff}
 .none{background:var(--sand);padding:32px;grid-column:1/-1}.none p{margin-bottom:18px}
 .list{position:fixed;z-index:5;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px var(--pad);background:var(--deep);color:#fff}.list .btn{min-height:48px;padding:8px 18px}
 </style>
-<section class="homes" id="homes"><div class="head"><h2 id="count" aria-live="polite"></h2><p>Rental prices are from Zara's earlier listings. Drawings stand in for photos.</p></div><div class="grid" id="grid"></div></section>
+<section class="homes" id="homes" hidden><div class="head"><h2 id="count" aria-live="polite"></h2></div><div class="grid" id="grid"></div></section>
 
 <style>
 .owners{margin-top:var(--gap);background:var(--sea);color:#fff;display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch}
@@ -86,18 +85,11 @@ footer{background:var(--deep);color:#fff;padding:32px var(--pad) 100px;font-size
 <script>
 {
 const $=i=>document.getElementById(i),wa=m=>"https://wa.me/255710741889?text="+encodeURIComponent(m);
-// n name, a area, t type, p price (0 = on request), s statuses, d description, k drawing, c colours [sky, wall, accent]
-const L=[
-{id:"petra",n:"Petra Bay Maysara",a:"Masaki",t:"Apartment",p:0,s:["Buy"],d:"New off-plan homes, 2 to 4 bedrooms, 177 to 281 m². Handover target Q2 2028.",k:"block",c:["#f3c9a5","#fff","#3f8b98"]},
-{id:"oys3",n:"Oysterbay 003z",a:"Oysterbay",t:"Villa",p:4000,s:["Rent"],d:"Villa to rent in Oysterbay.",k:"villa",c:["#bfe3e4","#fff","#0b4f5c"]},
-{id:"mas7",n:"Masaki 007z",a:"Masaki",t:"Apartment",p:1300,s:["Rent","Short stay"],d:"Apartment with an ocean view.",k:"tower",c:["#f3c9a5","#fff","#e5883a"]},
-{id:"insp",n:"Inspire",a:"Oysterbay",t:"Apartment",p:0,s:["Rent","Short stay"],d:"2 bedrooms, 2 bathrooms. Garden, balcony, generator and 24-hour security.",k:"block",c:["#cfe6d2","#f7efe0","#0b4f5c"]},
-{id:"oys2",n:"Oysterbay 002z",a:"Oysterbay",t:"Apartment",p:150,s:["Short stay"],d:"Short-stay apartment with an ocean view.",k:"view",c:["#bfe3e4","#f0dfc3","#e5883a"]},
-{id:"tanz",n:"The Tanzanite Residence",a:"Masaki",t:"Apartment",p:1300,s:["Rent"],d:"1 bedroom, 1 bathroom, kitchen and dining area on the first floor.",k:"block",c:["#f0dfc3","#fff","#e5883a"]},
-{id:"yasi",n:"Yasimin",a:"Dar es Salaam",t:"Duplex",p:2000,s:["Rent","Short stay"],d:"Duplex apartment with an ocean view.",k:"tower",c:["#bfe3e4","#f0dfc3","#0b4f5c"]},
-{id:"tres",n:"Treasure Victoria",a:"Dar es Salaam",t:"Apartment",p:100,s:["Short stay"],d:"Serviced 1 bedroom, fully furnished, with three balconies facing the Indian Ocean.",k:"view",c:["#f3c9a5","#fff","#0b4f5c"]},
-{id:"stay",n:"Staywell Studio",a:"Dar es Salaam",t:"Studio",p:1046,s:["Rent","Short stay"],d:"Studio at Graystone Place with an ocean view.",k:"tower",c:["#cfe6d2","#fff","#0b4f5c"]},
-{id:"fumb",n:"Bustani Villa, Fumba Town",a:"Zanzibar",t:"Villa",p:0,s:["Rent"],d:"3 bedrooms, 2 bathrooms, a balcony and a roof terrace.",k:"villa",c:["#f3c9a5","#fff","#e5883a"]}];
+// Zara's confirmed listings go here. The section stays hidden while this is empty. One line per home:
+// {id:"mas1",n:"Name",a:"Masaki",t:"Apartment",b:2,p:1500,per:"month",s:["Rent"],d:"Short description.",img:"photos/mas1.jpg"},
+// a and t must match an option in the Area and Type lists below. b bedrooms. p price in USD, 0 shows "Price on request".
+// per: "month", "night" or "" for a sale. s: any of "Rent", "Buy", "Short stay".
+const L=[];
 const R=(x,y,w,h,f,o="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${o}/>`;
 const palm=(x,y,h,s=1)=>{let f="";for(const a of[-165,-140,-105,-70,-38,-12]){const r=a*Math.PI/180,l=62*s,ex=x+h*.12+Math.cos(r)*l,ey=y-h+Math.sin(r)*l*.62+20*s;f+=`<path d="M${x+h*.12} ${y-h}Q${(x+h*.12+ex)/2} ${ey-34*s} ${ex} ${ey+12*s}Q${(x+h*.12+ex)/2} ${ey-8*s} ${x+h*.12} ${y-h}" fill="#1f6b4c"/>`}
 return `<path d="M${x-4*s} ${y}Q${x} ${y-h*.6} ${x+h*.12} ${y-h}Q${x+9*s} ${y-h*.55} ${x+6*s} ${y}Z" fill="#6b4a2e"/>`+f};
@@ -105,38 +97,35 @@ const tower=(x,y,w,fl,wall,acc,fh=46)=>{let o=R(x,y-fl*fh-14,w,fl*fh+14,wall)+R(
 for(let i=0;i<fl;i++){const t=y-(i+1)*fh;for(let j=0;j<3;j++){const q=x+w*(.07+j*.31),lit=(i*7+j*5)%4===0;o+=R(q,t,w*.24,fh*.72,lit?"#ffd98a":"#2f7f8b")+R(q+w*.115,t,2,fh*.72,"#ffffff99")}
 o+=R(x-9,t+fh*.72,w+18,5,acc)+`<path d="M${x-7} ${t+fh*.44}H${x+w+7}" stroke="#0c2a31" stroke-width="1.6" opacity=".55"/>`}return o};
 const villa=(x,y,w,wall,acc)=>{const h=w*.24;return R(x,y-h,w,h,wall)+R(x+w*.28,y-h*2,w*.58,h,wall)+R(x+w*.22,y-h*2-12,w*.72,12,acc)+R(x-14,y-h-9,w*.5,11,acc)+R(x+w*.05,y-h*.82,w*.36,h*.82,"#2f7f8b")+R(x+w*.17,y-h*.82,3,h*.82,"#fff")+R(x+w*.29,y-h*.82,3,h*.82,"#fff")+R(x+w*.48,y-h*.78,w*.09,h*.78,"#6b4a2e")+R(x+w*.64,y-h*.7,w*.28,h*.4,"#ffd98a")+R(x+w*.36,y-h*1.8,w*.42,h*.66,"#ffd98a")+R(x+w*.57,y-h*1.8,3,h*.66,"#fff")+`<path d="M${x+w*.28} ${y-h*1.32}H${x+w*.86}M${x+w*.28} ${y-h*1.2}H${x+w*.86}" stroke="#0c2a31" stroke-width="2" opacity=".6"/>`};
-const dhow=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-46 0H52L38 18H-30Z" fill="#6b4a2e"/><path d="M-2 0L-16 -86L46 -12Z" fill="#fff"/><path d="M-6 2L-20 -92" stroke="#6b4a2e" stroke-width="3"/></g>`;
-const waves=(y,w,f,n)=>{let o="";for(let i=0;i<n;i++)o+=R((i*211)%w,y+(i*37)%f,60+(i*29)%90,2.5,"#ffffff70");return o};
-const draw={
-tower:c=>R(0,0,400,300,c[0])+`<circle cx="318" cy="70" r="26" fill="#fff" opacity=".8"/>`+R(0,205,400,40,"#2f8f9b")+R(0,240,400,60,"#e2cda6")+tower(128,262,128,5,c[1],c[2],40)+palm(82,272,104,.8)+palm(318,276,84,.7),
-block:c=>R(0,0,400,300,c[0])+R(0,215,400,85,"#7fae7c")+tower(52,252,120,3,c[1],c[2],46)+tower(216,252,120,4,c[1],c[2],46)+palm(196,272,96,.75)+palm(372,276,120,.8)+R(120,268,170,14,"#6cc5cb"),
-villa:c=>R(0,0,400,300,c[0])+`<path d="M0 190Q100 130 210 178T400 160V300H0Z" fill="#7fae7c"/>`+villa(78,240,250,c[1],c[2])+R(0,240,400,60,"#e2cda6")+`<path d="M90 256H300L330 286H66Z" fill="#4fb3bd"/>`+palm(44,262,128,.9)+palm(352,258,104,.8),
-view:c=>R(0,0,400,300,c[1])+R(50,30,300,190,c[0])+`<circle cx="270" cy="82" r="22" fill="#fff"/>`+R(50,130,300,90,"#2f8f9b")+waves(140,300,60,0)+dhow(150,146,.5)+R(50,30,8,190,"#fff")+R(196,30,8,190,"#fff")+R(342,30,8,190,"#fff")+`<path d="M58 182H342M58 196H342" stroke="#0c2a31" stroke-width="2"/>`+R(0,220,400,80,"#c79a69")+`<path d="M20 24H74Q60 130 78 226H20ZM380 24H326Q340 130 322 226H380Z" fill="#fff" opacity=".85"/>`+`<rect x="96" y="214" width="190" height="46" rx="10" fill="${c[2]}"/><rect x="84" y="226" width="26" height="46" rx="8" fill="${c[2]}"/><rect x="272" y="226" width="26" height="46" rx="8" fill="${c[2]}"/>`+R(150,204,46,34,"#fff",'rx="6"')};
-$("scene").innerHTML=R(0,0,1400,860,"#bfe3e4")+`<circle cx="1130" cy="190" r="74" fill="#fff4d6"/><g fill="#fff" opacity=".75"><ellipse cx="820" cy="150" rx="120" ry="15"/><ellipse cx="900" cy="170" rx="90" ry="12"/><ellipse cx="1260" cy="290" rx="110" ry="13"/></g>`+R(0,520,1400,340,"#2f8f9b")+R(0,610,1400,250,"#0b6b79")+waves(530,1400,130,34)+dhow(250,640,1)+dhow(470,566,.5)
-+`<path d="M1400 470Q1180 470 1010 505Q820 520 700 548Q590 560 560 606Q640 640 620 690Q700 720 690 780Q760 810 770 860H1400Z" fill="#c9a673"/><path d="M1400 470Q1180 470 1010 505Q820 520 700 548Q590 560 560 590Q760 600 900 640Q1150 690 1400 690Z" fill="#7fae7c"/><path d="M560 606Q640 640 620 690L650 688Q664 646 600 604ZM620 690Q700 720 690 780L722 778Q730 722 652 688Z" fill="#a88452"/>`
-+tower(1010,560,120,7,"#fff","#e5883a",44)+tower(1210,580,140,8,"#f7efe0","#0b4f5c",44)+tower(872,574,96,4,"#f0dfc3","#0b4f5c",42)+palm(990,600,120,1)+palm(1180,610,150,1.1)+villa(640,604,210,"#fff","#e5883a")+palm(612,600,110,.95)+palm(866,622,96,.9)+palm(1376,640,170,1.2);
 const curve=(x,y,w,fl,fh)=>{let o="";for(let i=0;i<fl;i++){const s=i===fl-1?w*.14:0,t=y-(i+1)*fh,a=x+s,q=w-s*2;o+=R(a,t,q,fh,"#17525e",`rx="${fh*.45}"`);for(let j=0;j<5;j++)o+=R(a+q*(.09+j*.17),t+fh*.24,q*.13,fh*.6,(i*3+j*2)%5<3?"#ffd08a":"#3f8b98");o+=R(a-7,t+fh-7,q+14,9,"#f7efe0",'rx="4.5"')}return o+R(x+w*.1,y-fl*fh-8,w*.8,9,"#e5883a",'rx="4"')};
 $("petrapic").innerHTML=R(0,0,720,620,"#e5883a")+R(0,150,720,200,"#efa665")+R(0,290,720,200,"#f7c897")+`<circle cx="190" cy="300" r="66" fill="#fff1d8"/>`+R(0,400,720,220,"#0f3a43")+curve(20,470,190,5,42)+curve(510,470,190,5,42)+curve(90,530,240,5,56)+curve(380,530,250,5,56)+R(0,530,720,90,"#123f48")+R(120,556,480,30,"#3f8b98",'rx="15"')+palm(60,560,190,1.4)+palm(352,560,150,1.1)+palm(662,566,210,1.4);
 $("petrago").href=wa("Hello Zara Real Estate, please send me the floor plans, prices and payment plan for Petra Bay Maysara.");
 $("ownpic").innerHTML=R(0,0,640,480,"#f3c9a5")+`<circle cx="500" cy="120" r="46" fill="#fff4d6"/><path d="M0 300Q180 220 360 290T640 250V480H0Z" fill="#7fae7c"/>`+villa(130,380,390,"#fff","#e5883a")+R(0,380,640,100,"#e2cda6")+`<path d="M150 404H470L520 456H110Z" fill="#4fb3bd"/>`+palm(76,410,210,1.5)+palm(560,404,170,1.3);
+document.documentElement.classList.add("js");
+const nav=$("nav"),menu=$("menu"),toggle=o=>{nav.classList.toggle("open",o);menu.setAttribute("aria-expanded",o);menu.textContent=o?"Close":"Menu"};
+menu.addEventListener("click",()=>toggle(!nav.classList.contains("open")));nav.addEventListener("click",()=>toggle(false));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){toggle(false);menu.focus()}});
 let mode="Rent",saved=[];try{saved=JSON.parse(localStorage.getItem("zara-list")||"[]").filter(i=>L.some(h=>h.id===i))}catch{}
 const opt=(i,a)=>$(i).innerHTML=a.map(([v,t])=>`<option value="${v}">${t}</option>`).join("");
-opt("area",[["","All areas"],...["Masaki","Oysterbay","Dar es Salaam","Zanzibar"].map(a=>[a,a==="Dar es Salaam"?"Elsewhere in Dar":a])]);
-opt("type",[["","Any type"],...["Apartment","Duplex","Studio","Villa"].map(a=>[a,a])]);
-const budgets=()=>opt("budget",mode==="Buy"?[["","Any budget"]]:mode==="Short stay"?[["","Any budget"],[150,"Up to $150"],[1500,"Up to $1,500"]]:[["","Any budget"],[1500,"Up to $1,500"],[2500,"Up to $2,500"],[5000,"Up to $5,000"]]);
-const ask=h=>wa(`Hello Zara Real Estate, I'd like to ask about ${h.n}${h.a==="Dar es Salaam"?"":" ("+h.a+")"}. Is it available, and what is the price?`);
+opt("area",[["","Any area"],...["Masaki","Oysterbay","Msasani","Elsewhere in Dar es Salaam","Zanzibar"].map(a=>[a,a])]);
+opt("type",[["","Any type"],...["Apartment","House or villa","Studio","Land"].map(a=>[a,a])]);
+opt("beds",[["","Any number"],["1","1"],["2","2"],["3","3"],["4","4 or more"]]);
+const ask=h=>wa(`Hello Zara Real Estate, I'd like to ask about ${h.n} (${h.a}). Is it available?`);
 const list=()=>{$("list").hidden=!saved.length;$("listn").textContent=saved.length+(saved.length===1?" home":" homes")+" to view";$("send").href=wa("Hello Zara Real Estate, I'd like to view these homes:\n"+saved.map(i=>"- "+L.find(h=>h.id===i).n).join("\n")+"\nWhen can we arrange a visit?")};
 const show=()=>{$("tabs").innerHTML=["Rent","Buy","Short stay"].map(m=>`<button type="button" data-m="${m}" aria-pressed="${m===mode}">${m}</button>`).join("");
-const a=$("area").value,t=$("type").value,b=+$("budget").value,r=L.filter(h=>h.s.includes(mode)&&(!a||h.a===a)&&(!t||h.t===t)&&(!b||!h.p||h.p<=b)),what=mode==="Buy"?"for sale":mode==="Rent"?"to rent":"for a short stay";
-$("count").textContent=r.length?`${r.length} ${r.length===1?"home":"homes"} ${what}`:`Homes ${what}`;$("go").textContent=r.length?`Show ${r.length} ${r.length===1?"home":"homes"}`:"See options";
-$("grid").innerHTML=r.map(h=>`<article class="card"><div class="pic"><svg viewBox="0 0 400 300" role="img" aria-label="Drawing of ${h.t==="Apartment"?"an apartment":"a "+h.t.toLowerCase()}">${draw[h.k](h.c)}</svg><span>${h.t}</span></div><div class="price">${h.p?"$"+h.p.toLocaleString("en-US"):"Price on request"}</div><h3>${h.n}${h.n.includes(h.a)||h.a==="Zanzibar"&&0?"":", "+h.a}</h3><p>${h.d}</p><div class="act"><button class="add" type="button" data-id="${h.id}" aria-pressed="${saved.includes(h.id)}">${saved.includes(h.id)?"On your list":"Add to viewing"}</button><a class="btn" href="${ask(h)}" rel="noopener">WhatsApp</a></div></article>`).join("")||`<div class="none"><p>${mode==="Buy"?"Nothing on sale matches those filters. Tell an agent the area, size and budget you want.":"Nothing matches those filters. Widen them, or tell an agent what you need."}</p><a class="btn" rel="noopener" href="${wa(`Hello Zara Real Estate, I'm looking for a home ${what}${a?" in "+a:""}. Can you help?`)}">Tell an agent</a></div>`;list()};
-$("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){mode=b.dataset.m;budgets();show();document.querySelector(`[data-m="${mode}"]`).focus()}});
-for(const i of["area","type","budget"])$(i).addEventListener("change",show);
+const a=$("area").value,t=$("type").value,b=$("beds").value,land=t==="Land";$("beds").disabled=land;
+const what=mode==="Buy"?"to buy":mode==="Rent"?"to rent":"for a short stay";
+$("go").href=wa(`Hello Zara Real Estate, I'm looking for ${land?"land":t==="House or villa"?"a house or villa":t==="Apartment"?"an apartment":t==="Studio"?"a studio":"a home"} ${what}.\nArea: ${a||"any"}${land?"":`\nBedrooms: ${b==="4"?"4 or more":b||"any"}`}\nWhat do you have available?`);
+const r=L.filter(h=>h.s.includes(mode)&&(!a||h.a===a)&&(!t||h.t===t)&&(!b||(b==="4"?h.b>=4:h.b===+b)));
+$("homes").hidden=!L.length;$("count").textContent=r.length?`${r.length} ${r.length===1?"home":"homes"} ${what}`:`No listed homes ${what} match`;
+$("grid").innerHTML=r.map(h=>`<article class="card"><div class="pic"><img src="${h.img}" alt="${h.n}" loading="lazy"><span>${h.t}</span></div><div class="price">${h.p?"$"+h.p.toLocaleString("en-US")+(h.per?" a "+h.per:""):"Price on request"}</div><h3>${h.n}, ${h.a}</h3><p>${h.d}</p><div class="act"><button class="add" type="button" data-id="${h.id}" aria-pressed="${saved.includes(h.id)}">${saved.includes(h.id)?"On your list":"Add to viewing"}</button><a class="btn" href="${ask(h)}" rel="noopener">WhatsApp</a></div></article>`).join("");list()};
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){mode=b.dataset.m;show();document.querySelector(`[data-m="${mode}"]`).focus()}});
+for(const i of["area","type","beds"])$(i).addEventListener("change",show);
 $("grid").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(!b)return;const i=b.dataset.id;saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];try{localStorage.setItem("zara-list",JSON.stringify(saved))}catch{}const on=saved.includes(i);b.setAttribute("aria-pressed",on);b.textContent=on?"On your list":"Add to viewing";list()});
 $("svc").innerHTML=["Home and apartment rentals","Land and home sales","Property concierge","Property management","Corporate and relocation services","Short stays and holiday lets","Property photography and interiors","Property marketing"].map(s=>`<li><a rel="noopener" href="${wa("Hello Zara Real Estate, I'd like to ask about: "+s+".")}">${s}<span aria-hidden="true">→</span></a></li>`).join("");
 $("own").href=wa("Hello Zara Real Estate, I own a property and would like to list it with you.");$("hello").href=wa("Hello Zara Real Estate, I'd like some help finding a property.");
-const start=d=>{if(d?.mode){mode=d.mode}budgets();for(const i of["area","type","budget"])if(d?.[i])$(i).value=d[i];show()};
-const hot=window.claude?.hot;hot?.snapshot?.(()=>({mode,area:$("area").value,type:$("type").value,budget:$("budget").value}));
+const start=d=>{if(d?.mode)mode=d.mode;for(const i of["area","type","beds"])if(d?.[i])$(i).value=d[i];show()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({mode,area:$("area").value,type:$("type").value,beds:$("beds").value}));
 hot?.ready?hot.ready(start):start(hot?.data??{});
 }
 </script>
